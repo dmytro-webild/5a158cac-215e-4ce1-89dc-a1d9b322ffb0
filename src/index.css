@@ -9,14 +9,14 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #0f6e7c;
+  --primary-cta: #b8461e;
   --primary-cta-text: #ffffff;
-  --secondary-cta: #e0eef0;
-  --secondary-cta-text: #0c1c20;
-  --background-accent: #0f6e7c;
+  --secondary-cta: #f5e8df;
+  --secondary-cta-text: #2a160e;
+  --background-accent: #b8461e;
 
-  --background: #f0f7f8;
-  --foreground: #0c1c20;
+  --background: #fbf4ef;
+  --foreground: #2a160e;
   --card: #ffffff;
   --card-foreground: var(--foreground);
   --popover: var(--card);
@@ -25,47 +25,47 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #d9e9ec;
-  --muted-foreground: #4b5f64;
+  --muted: #f1e2d8;
+  --muted-foreground: #6d5a50;
   --accent: var(--background-accent);
   --accent-foreground: #ffffff;
-  --accent-strong: #0a4a54;
-  --deep: #dfedf0;
-  --deep-foreground: #0c1c20;
+  --accent-strong: #7a2a10;
+  --deep: #f5e6dc;
+  --deep-foreground: #2a160e;
   --destructive: #ff6b8a;
   --destructive-foreground: #040015;
-  --border: #cfe1e4;
+  --border: #ead8cc;
   --input: #282344;
   --ring: var(--primary-cta);
 
-  --sky-top: #9ed4dc;
-  --sky-mid: #cbe9ed;
-  --sky-low: #ecf6f7;
-  --sky-glow: #fff0c8;
-  --sky-core: #fffdf4;
+  --sky-top: #f0b898;
+  --sky-mid: #f8d6c0;
+  --sky-low: #fdeee4;
+  --sky-glow: #ffd0a0;
+  --sky-core: #fffaf2;
   --sky-light: #ffffff;
-  --water-deep: #b4dde3;
-  --water-horizon: #dff0f2;
+  --water-deep: #f0c8b0;
+  --water-horizon: #f8e2d4;
   --water-glint: #ffffff;
-  --halo-ring: #2a9aaa;
+  --halo-ring: #d06a40;
   --scene-tone: light;
-  --btn-bg: #0c1c20;
-  --btn-fg: #f0f7f8;
-  --glass-ink: #0c1c20;
-  --hero-background: #010b0e;
-  --hero-foreground: #f0f7f8;
-  --hero-secondary: #031c22;
-  --hero-border: #1c3a40;
-  --hero-sky-top: #05242c;
-  --hero-sky-mid: #156a78;
-  --hero-sky-low: #5ab0bc;
-  --hero-sky-glow: #ffe0b0;
-  --hero-sky-core: #fffbee;
-  --hero-sky-light: #a8eef4;
-  --hero-water-deep: #03161a;
-  --hero-water-horizon: #1f6a74;
-  --hero-water-glint: #ffe4c0;
-  --hero-halo-ring: #2a9aaa;
+  --btn-bg: #2a160e;
+  --btn-fg: #fbf4ef;
+  --glass-ink: #2a160e;
+  --hero-background: #140602;
+  --hero-foreground: #fbf4ef;
+  --hero-secondary: #2a0e06;
+  --hero-border: #40261c;
+  --hero-sky-top: #3a1208;
+  --hero-sky-mid: #8a3a1e;
+  --hero-sky-low: #d07a50;
+  --hero-sky-glow: #ffc890;
+  --hero-sky-core: #fff6ea;
+  --hero-sky-light: #ffb890;
+  --hero-water-deep: #1e0a04;
+  --hero-water-horizon: #8a4a2a;
+  --hero-water-glint: #ffd0a8;
+  --hero-halo-ring: #d06a40;
 
   --font-heading: "Manrope", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-body: "Manrope", "Helvetica Neue", Helvetica, Arial, sans-serif;
@@ -153,9 +153,9 @@ main[data-night-top] > header {
   --water-horizon: var(--hero-water-horizon);
   --water-glint: var(--hero-water-glint);
   --halo-ring: var(--hero-halo-ring);
-  --btn-bg: #0c1c20;
-  --btn-fg: #f0f7f8;
-  --glass-ink: #0c1c20;
+  --btn-bg: #2a160e;
+  --btn-fg: #fbf4ef;
+  --glass-ink: #2a160e;
 }
 
 @layer base {
