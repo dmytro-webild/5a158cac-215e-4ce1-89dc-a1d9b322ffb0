@@ -1,4 +1,4 @@
-@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Lora:wght@400;500;600;700&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Instrument+Serif&family=Lora:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&family=Manrope:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 @import "./styles/animations.css";
 @import "./styles/masks.css";
@@ -9,14 +9,14 @@
 
 /* webild:theme-ai */
 :root {
-  --primary-cta: #2856c8;
+  --primary-cta: #0f6e7c;
   --primary-cta-text: #ffffff;
-  --secondary-cta: #e5edf5;
-  --secondary-cta-text: #0e1726;
-  --background-accent: #2856c8;
+  --secondary-cta: #e0eef0;
+  --secondary-cta-text: #0c1c20;
+  --background-accent: #0f6e7c;
 
-  --background: #f2f6fa;
-  --foreground: #0e1726;
+  --background: #f0f7f8;
+  --foreground: #0c1c20;
   --card: #ffffff;
   --card-foreground: var(--foreground);
   --popover: var(--card);
@@ -25,50 +25,50 @@
   --primary-foreground: var(--primary-cta-text);
   --secondary: var(--secondary-cta);
   --secondary-foreground: var(--secondary-cta-text);
-  --muted: #dde6f0;
-  --muted-foreground: #4c586a;
+  --muted: #d9e9ec;
+  --muted-foreground: #4b5f64;
   --accent: var(--background-accent);
   --accent-foreground: #ffffff;
-  --accent-strong: #1a3a8c;
-  --deep: #e6edf5;
-  --deep-foreground: #0e1726;
+  --accent-strong: #0a4a54;
+  --deep: #dfedf0;
+  --deep-foreground: #0c1c20;
   --destructive: #ff6b8a;
   --destructive-foreground: #040015;
-  --border: #d3dde8;
+  --border: #cfe1e4;
   --input: #282344;
   --ring: var(--primary-cta);
 
-  --sky-top: #9dbbe6;
-  --sky-mid: #cadcf2;
-  --sky-low: #eef4fa;
-  --sky-glow: #ffdcbc;
-  --sky-core: #fffaf2;
+  --sky-top: #9ed4dc;
+  --sky-mid: #cbe9ed;
+  --sky-low: #ecf6f7;
+  --sky-glow: #fff0c8;
+  --sky-core: #fffdf4;
   --sky-light: #ffffff;
-  --water-deep: #b9cfea;
-  --water-horizon: #e1ebf6;
+  --water-deep: #b4dde3;
+  --water-horizon: #dff0f2;
   --water-glint: #ffffff;
-  --halo-ring: #4a78c8;
+  --halo-ring: #2a9aaa;
   --scene-tone: light;
-  --btn-bg: #0e1726;
-  --btn-fg: #f2f6fa;
-  --glass-ink: #0e1726;
-  --hero-background: #010a1a;
-  --hero-foreground: #f2f6fa;
-  --hero-secondary: #081630;
-  --hero-border: #1f2a40;
-  --hero-sky-top: #0a1634;
-  --hero-sky-mid: #24479a;
-  --hero-sky-low: #5682c4;
-  --hero-sky-glow: #ffc4a0;
-  --hero-sky-core: #fff6ee;
-  --hero-sky-light: #9cc0ff;
-  --hero-water-deep: #061026;
-  --hero-water-horizon: #2f5596;
-  --hero-water-glint: #ffd2b4;
-  --hero-halo-ring: #4a78c8;
+  --btn-bg: #0c1c20;
+  --btn-fg: #f0f7f8;
+  --glass-ink: #0c1c20;
+  --hero-background: #010b0e;
+  --hero-foreground: #f0f7f8;
+  --hero-secondary: #031c22;
+  --hero-border: #1c3a40;
+  --hero-sky-top: #05242c;
+  --hero-sky-mid: #156a78;
+  --hero-sky-low: #5ab0bc;
+  --hero-sky-glow: #ffe0b0;
+  --hero-sky-core: #fffbee;
+  --hero-sky-light: #a8eef4;
+  --hero-water-deep: #03161a;
+  --hero-water-horizon: #1f6a74;
+  --hero-water-glint: #ffe4c0;
+  --hero-halo-ring: #2a9aaa;
 
-  --font-heading: "Instrument Serif", "Helvetica Neue", Helvetica, Arial, sans-serif;
-  --font-body: "Lora", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-heading: "Manrope", "Helvetica Neue", Helvetica, Arial, sans-serif;
+  --font-body: "Manrope", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --font-label: "Figtree", "Helvetica Neue", Helvetica, Arial, sans-serif;
   --heading-weight: 400;
   --heading-tracking: -0.035em;
@@ -153,9 +153,9 @@ main[data-night-top] > header {
   --water-horizon: var(--hero-water-horizon);
   --water-glint: var(--hero-water-glint);
   --halo-ring: var(--hero-halo-ring);
-  --btn-bg: #0e1726;
-  --btn-fg: #f2f6fa;
-  --glass-ink: #0e1726;
+  --btn-bg: #0c1c20;
+  --btn-fg: #f0f7f8;
+  --glass-ink: #0c1c20;
 }
 
 @layer base {
@@ -177,14 +177,14 @@ main[data-night-top] > header {
     margin: 0;
     background-color: var(--background);
     color: var(--foreground);
-    font-family: "Lora", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Manrope", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: 400;
     -webkit-font-smoothing: antialiased;
     min-height: 100vh;
   }
 
   h1, h2, h3, h4, h5, h6 {
-    font-family: "Instrument Serif", "Helvetica Neue", Helvetica, Arial, sans-serif;
+    font-family: "Manrope", "Helvetica Neue", Helvetica, Arial, sans-serif;
     font-weight: var(--heading-weight);
     letter-spacing: var(--heading-tracking);
     line-height: var(--heading-leading);
